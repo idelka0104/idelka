@@ -1,0 +1,14 @@
+idelka@idelka-VirtualBox:~$  cd ~/socket/lab01_tcp_echo_one
+idelka@idelka-VirtualBox:~/socket/lab01_tcp_echo_one$ python3 client.py
+echo hello
+idelka@idelka-VirtualBox:~/socket/lab01_tcp_echo_one$ cd ~/socket/lab04_pickle_and_udp/pickle
+idelka@idelka-VirtualBox:~/socket/lab04_pickle_and_udp/pickle$ python3 client.py
+echo {'name': 'alice', 'n': 42}
+idelka@idelka-VirtualBox:~$ cd ~/socket/lab04_pickle_and_udp/udp
+idelka@idelka-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ python3 client.py
+echo hello udp
+idelka@idelka-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ 
+idelka@idelka-VirtualBox:~$ cd ~/socket/lab04_pickle_and_udp/udp
+idelka@idelka-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ python3 client.py
+echo hello udp
+idelka@idelka-VirtualBox:~/socket/lab04_pickle_and_udp/udp$ 
